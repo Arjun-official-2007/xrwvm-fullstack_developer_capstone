@@ -1,0 +1,92 @@
+{
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Alex Carter",
+      "dealership": 1,
+      "review": "Great service and friendly staff. Fantastic experience!",
+      "purchase": true,
+      "purchase_date": "2023-01-10",
+      "car_make": "Toyota",
+      "car_model": "Camry",
+      "car_year": 2022
+    },
+    {
+      "id": 2,
+      "name": "Maria Lopez",
+      "dealership": 1,
+      "review": "Long waiting time and rude behaviour. Very disappointing.",
+      "purchase": true,
+      "purchase_date": "2023-02-11",
+      "car_make": "Kia",
+      "car_model": "Cerato",
+      "car_year": 2021
+    },
+    {
+      "id": 3,
+      "name": "John Smith",
+      "dealership": 3,
+      "review": "Fantastic services. The team helped me find the perfect SUV.",
+      "purchase": true,
+      "purchase_date": "2023-03-12",
+      "car_make": "NISSAN",
+      "car_model": "Pathfinder",
+      "car_year": 2023
+    },
+    {
+      "id": 4,
+      "name": "Priya Nair",
+      "dealership": 3,
+      "review": "Average experience, prices were okay.",
+      "purchase": false,
+      "purchase_date": "2023-04-13",
+      "car_make": "Audi",
+      "car_model": "A4",
+      "car_year": 2020
+    },
+    {
+      "id": 5,
+      "name": "David Lee",
+      "dealership": 4,
+      "review": "Excellent deals and very honest dealer. Highly recommended!",
+      "purchase": true,
+      "purchase_date": "2023-05-14",
+      "car_make": "Mercedes",
+      "car_model": "C-Class",
+      "car_year": 2023
+    },
+    {
+      "id": 6,
+      "name": "Sara Khan",
+      "dealership": 5,
+      "review": "Poor after-sales support. I would not come back.",
+      "purchase": true,
+      "purchase_date": "2023-06-15",
+      "car_make": "Toyota",
+      "car_model": "Corolla",
+      "car_year": 2019
+    },
+    {
+      "id": 7,
+      "name": "Tom Brown",
+      "dealership": 2,
+      "review": "Smooth purchase, quick paperwork and great price.",
+      "purchase": true,
+      "purchase_date": "2023-07-16",
+      "car_make": "Audi",
+      "car_model": "A5",
+      "car_year": 2022
+    },
+    {
+      "id": 8,
+      "name": "Anna White",
+      "dealership": 6,
+      "review": "Nice showroom and helpful staff.",
+      "purchase": false,
+      "purchase_date": "2023-08-17",
+      "car_make": "Kia",
+      "car_model": "Sorrento",
+      "car_year": 2021
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dealerships": [
+    {
+      "id": 1,
+      "city": "El Paso",
+      "state": "Texas",
+      "st": "TX",
+      "address": "3 Nova Court",
+      "zip": "88563",
+      "lat": "31.6948",
+      "long": "-106.3",
+      "short_name": "Best Cars",
+      "full_name": "Best Cars El Paso"
+    },
+    {
+      "id": 2,
+      "city": "Minneapolis",
+      "state": "Minnesota",
+      "st": "MN",
+      "address": "7 Elm Street",
+      "zip": "55401",
+      "lat": "44.98",
+      "long": "-93.27",
+      "short_name": "Car World",
+      "full_name": "Car World Minneapolis"
+    },
+    {
+      "id": 3,
+      "city": "Topeka",
+      "state": "Kansas",
+      "st": "KS",
+      "address": "12 Capitol Ave",
+      "zip": "66603",
+      "lat": "39.0473",
+      "long": "-95.6752",
+      "short_name": "Kansas Motors",
+      "full_name": "Kansas Motors Topeka"
+    },
+    {
+      "id": 4,
+      "city": "Wichita",
+      "state": "Kansas",
+      "st": "KS",
+      "address": "88 Douglas Road",
+      "zip": "67202",
+      "lat": "37.6872",
+      "long": "-97.3301",
+      "short_name": "Prairie Auto",
+      "full_name": "Prairie Auto Wichita"
+    },
+    {
+      "id": 5,
+      "city": "Overland Park",
+      "state": "Kansas",
+      "st": "KS",
+      "address": "450 Metcalf Blvd",
+      "zip": "66204",
+      "lat": "38.9822",
+      "long": "-94.6708",
+      "short_name": "Sunflower Cars",
+      "full_name": "Sunflower Cars Overland Park"
+    },
+    {
+      "id": 6,
+      "city": "Denver",
+      "state": "Colorado",
+      "st": "CO",
+      "address": "21 Mountain View",
+      "zip": "80202",
+      "lat": "39.7392",
+      "long": "-104.9903",
+      "short_name": "Rocky Autos",
+      "full_name": "Rocky Autos Denver"
+    },
+    {
+      "id": 7,
+      "city": "Austin",
+      "state": "Texas",
+      "st": "TX",
+      "address": "900 Congress Ave",
+      "zip": "78701",
+      "lat": "30.2672",
+      "long": "-97.7431",
+      "short_name": "Lone Star Cars",
+      "full_name": "Lone Star Cars Austin"
+    },
+    {
+      "id": 8,
+      "city": "Sacramento",
+      "state": "California",
+      "st": "CA",
+      "address": "15 Capitol Mall",
+      "zip": "95814",
+      "lat": "38.5816",
+      "long": "-121.4944",
+      "short_name": "Golden Motors",
+      "full_name": "Golden Motors Sacramento"
+    },
+    {
+      "id": 9,
+      "city": "Phoenix",
+      "state": "Arizona",
+      "st": "AZ",
+      "address": "77 Desert Road",
+      "zip": "85001",
+      "lat": "33.4484",
+      "long": "-112.074",
+      "short_name": "Desert Drive",
+      "full_name": "Desert Drive Phoenix"
+    },
+    {
+      "id": 10,
+      "city": "Chicago",
+      "state": "Illinois",
+      "st": "IL",
+      "address": "300 Lake Shore Dr",
+      "zip": "60601",
+      "lat": "41.8781",
+      "long": "-87.6298",
+      "short_name": "Windy City Cars",
+      "full_name": "Windy City Cars Chicago"
+    }
+  ]
+}
